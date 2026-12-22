@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Home on 2027 Pass the SALT | Free Software &amp; Security conference, 10th edition 🎉</title>
+		<link>https://2027.pass-the-salt.org/</link>
+		<description>Recent content in Home on 2027 Pass the SALT | Free Software &amp; Security conference, 10th edition 🎉</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 29 Jun 2027 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://2027.pass-the-salt.org/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Core team</title>
+				<link>https://2027.pass-the-salt.org/organizers/coreteam/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://2027.pass-the-salt.org/organizers/coreteam/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Organizer Handbook</title>
+				<link>https://2027.pass-the-salt.org/handbook/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://2027.pass-the-salt.org/handbook/</guid>
+				<description>&lt;h2 id=&#34;welcome--how-to-use-this&#34;&gt;Welcome &amp;amp; how to use this&lt;a class=&#34;g-anchor&#34; href=&#34;#welcome--how-to-use-this&#34; aria-hidden=&#34;true&#34; tabindex=&#34;-1&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Thank you for helping run Your Community. Organizing is a team effort, and you are never expected to do it alone. This handbook is the &lt;em&gt;why&lt;/em&gt; and &lt;em&gt;what&lt;/em&gt;, the principles and expectations. The &lt;a href=&#34;https://2027.pass-the-salt.org/runbooks/&#34;&gt;Runbooks&lt;/a&gt; are the &lt;em&gt;how&lt;/em&gt;, tick-box checklists you follow the week of an event.&lt;/p&gt;&#xA;&lt;div class=&#34;g-callout&#34;&gt;&#xD;&#xA;  &lt;i class=&#34;fa-solid fa-circle-info&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt;&#xD;&#xA;  &lt;div class=&#34;g-callout__body&#34;&gt;&#xD;&#xA;    &lt;div class=&#34;g-callout__title&#34;&gt;Our north star&lt;/div&gt;&#xD;&#xA;&lt;p&gt;Every decision comes back to one question: &lt;em&gt;will this help someone who has never been to a meetup feel welcome here?&lt;/em&gt; If yes, we&amp;rsquo;re on the right track.&lt;/p&gt;&#xA;  &lt;/div&gt;&#xD;&#xA;&lt;/div&gt;</description>
+			</item>
+			<item>
+				<title>Catholic University of Lille</title>
+				<link>https://2027.pass-the-salt.org/sponsors/ucl/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://2027.pass-the-salt.org/sponsors/ucl/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>D-Day team</title>
+				<link>https://2027.pass-the-salt.org/organizers/ddayteam/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://2027.pass-the-salt.org/organizers/ddayteam/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Meetup Runbooks</title>
+				<link>https://2027.pass-the-salt.org/runbooks/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://2027.pass-the-salt.org/runbooks/</guid>
+				<description>&lt;h2 id=&#34;1--book-a-venue&#34;&gt;1 · Book a venue&lt;a class=&#34;g-anchor&#34; href=&#34;#1--book-a-venue&#34; aria-hidden=&#34;true&#34; tabindex=&#34;-1&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Lock the room before anything else, the date depends on it. See the handbook&amp;rsquo;s &lt;a href=&#34;https://2027.pass-the-salt.org/handbook/&#34;&gt;venue criteria&lt;/a&gt; for what makes a good space.&lt;/p&gt;&#xA;&lt;div class=&#34;g-checklist&#34; data-key=&#34;rb-venue&#34;&gt;&#xD;&#xA;  &lt;div class=&#34;g-checklist__head&#34;&gt;&#xD;&#xA;    &lt;span&gt;Checklist&lt;/span&gt;&#xD;&#xA;    &lt;span class=&#34;g-checklist__count&#34;&gt;0/8 done&lt;/span&gt;&#xD;&#xA;  &lt;/div&gt;&#xD;&#xA;  &lt;ul&gt;&#xD;&#xA;    &lt;li&gt;&#xD;&#xA;      &lt;button class=&#34;g-check&#34; type=&#34;button&#34; role=&#34;checkbox&#34; aria-checked=&#34;false&#34;&gt;&#xD;&#xA;        &lt;span class=&#34;g-check__box&#34;&gt;&lt;/span&gt;&#xD;&#xA;        &lt;span class=&#34;g-check__label&#34;&gt;&lt;/span&gt;&#xD;&#xA;      &lt;/button&gt;&#xD;&#xA;    &lt;/li&gt;&#xD;&#xA;    &lt;li&gt;&#xD;&#xA;      &lt;button class=&#34;g-check&#34; type=&#34;button&#34; role=&#34;checkbox&#34; aria-checked=&#34;false&#34;&gt;&#xD;&#xA;        &lt;span class=&#34;g-check__box&#34;&gt;&lt;/span&gt;&#xD;&#xA;        &lt;span class=&#34;g-check__label&#34;&gt;Shortlist 2–3 possible venues from our host contacts.&lt;/span&gt;&#xD;&#xA;      &lt;/button&gt;&#xD;&#xA;    &lt;/li&gt;&#xD;&#xA;    &lt;li&gt;&#xD;&#xA;      &lt;button class=&#34;g-check&#34; type=&#34;button&#34; role=&#34;checkbox&#34; aria-checked=&#34;false&#34;&gt;&#xD;&#xA;        &lt;span class=&#34;g-check__box&#34;&gt;&lt;/span&gt;&#xD;&#xA;        &lt;span class=&#34;g-check__label&#34;&gt;Confirm capacity (20–40), step-free access and an accessible washroom.&lt;/span&gt;&#xD;&#xA;      &lt;/button&gt;&#xD;&#xA;    &lt;/li&gt;&#xD;&#xA;    &lt;li&gt;&#xD;&#xA;      &lt;button class=&#34;g-check&#34; type=&#34;button&#34; role=&#34;checkbox&#34; aria-checked=&#34;false&#34;&gt;&#xD;&#xA;        &lt;span class=&#34;g-check__box&#34;&gt;&lt;/span&gt;&#xD;&#xA;        &lt;span class=&#34;g-check__label&#34;&gt;Confirm the equipment and setup your format needs.&lt;/span&gt;&#xD;&#xA;      &lt;/button&gt;&#xD;&#xA;    &lt;/li&gt;&#xD;&#xA;    &lt;li&gt;&#xD;&#xA;      &lt;button class=&#34;g-check&#34; type=&#34;button&#34; role=&#34;checkbox&#34; aria-checked=&#34;false&#34;&gt;&#xD;&#xA;        &lt;span class=&#34;g-check__box&#34;&gt;&lt;/span&gt;&#xD;&#xA;        &lt;span class=&#34;g-check__label&#34;&gt;Agree the date, start/end time and who holds the key.&lt;/span&gt;&#xD;&#xA;      &lt;/button&gt;&#xD;&#xA;    &lt;/li&gt;&#xD;&#xA;    &lt;li&gt;&#xD;&#xA;      &lt;button class=&#34;g-check&#34; type=&#34;button&#34; role=&#34;checkbox&#34; aria-checked=&#34;false&#34;&gt;&#xD;&#xA;        &lt;span class=&#34;g-check__box&#34;&gt;&lt;/span&gt;&#xD;&#xA;        &lt;span class=&#34;g-check__label&#34;&gt;Visit or verify the room in person.&lt;/span&gt;&#xD;&#xA;      &lt;/button&gt;&#xD;&#xA;    &lt;/li&gt;&#xD;&#xA;    &lt;li&gt;&#xD;&#xA;      &lt;button class=&#34;g-check&#34; type=&#34;button&#34; role=&#34;checkbox&#34; aria-checked=&#34;false&#34;&gt;&#xD;&#xA;        &lt;span class=&#34;g-check__box&#34;&gt;&lt;/span&gt;&#xD;&#xA;        &lt;span class=&#34;g-check__label&#34;&gt;Get the host&amp;rsquo;s day-of phone number and building access details.&lt;/span&gt;&#xD;&#xA;      &lt;/button&gt;&#xD;&#xA;    &lt;/li&gt;&#xD;&#xA;    &lt;li&gt;&#xD;&#xA;      &lt;button class=&#34;g-check&#34; type=&#34;button&#34; role=&#34;checkbox&#34; aria-checked=&#34;false&#34;&gt;&#xD;&#xA;        &lt;span class=&#34;g-check__box&#34;&gt;&lt;/span&gt;&#xD;&#xA;        &lt;span class=&#34;g-check__label&#34;&gt;Send the host a written confirmation with date, time and headcount.&lt;/span&gt;&#xD;&#xA;      &lt;/button&gt;&#xD;&#xA;    &lt;/li&gt;&#xD;&#xA;  &lt;/ul&gt;&#xD;&#xA;&lt;/div&gt;&#xD;&#xA;&lt;h2 id=&#34;2--line-up-a-session-host&#34;&gt;2 · Line up a session host&lt;a class=&#34;g-anchor&#34; href=&#34;#2--line-up-a-session-host&#34; aria-hidden=&#34;true&#34; tabindex=&#34;-1&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;A confirmed venue makes it easy to invite a host. Remember: first-timers welcome, offer to help them prepare.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Video team</title>
+				<link>https://2027.pass-the-salt.org/organizers/videoteam/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://2027.pass-the-salt.org/organizers/videoteam/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Program Committe</title>
+				<link>https://2027.pass-the-salt.org/organizers/programcommittee/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://2027.pass-the-salt.org/organizers/programcommittee/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>2027 Pass the SALT edition</title>
+				<link>https://2027.pass-the-salt.org/events/2027-edition/</link>
+				<pubDate>Tue, 29 Jun 2027 00:00:00 +0000</pubDate>
+				<guid>https://2027.pass-the-salt.org/events/2027-edition/</guid>
+				<description>&lt;p&gt;Our 10th edition is there. Let&amp;rsquo;s make it as memorable as we can ❤️&lt;/p&gt;&#xA;&lt;h3 id=&#34;main-information&#34;&gt;Main information:&lt;a class=&#34;g-anchor&#34; href=&#34;#main-information&#34; aria-hidden=&#34;true&#34; tabindex=&#34;-1&#34;&gt;&lt;/a&gt;&lt;/h3&gt;&#xD;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;📆 &lt;strong&gt;dates:&lt;/strong&gt; From Tuesday &lt;strong&gt;June 29&lt;/strong&gt; at 2PM to Thursday &lt;strong&gt;July 1, 2027&lt;/strong&gt;.&lt;/li&gt;&#xA;&lt;li&gt;🌐 &lt;strong&gt;location:&lt;/strong&gt; like the 2 previous editions, the 2027 conference will take place at the &lt;strong&gt;Lille Catholic University&lt;/strong&gt;, in the center of Lille, France (&lt;a href=&#34;https://maps.app.goo.gl/J2uYiRaoKP7VmMSk8&#34;&gt;Google Maps&lt;/a&gt; | &lt;a href=&#34;https://osm.org/go/0EgIjC2uR&#34;&gt;Openstreetmap&lt;/a&gt;).&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;timeline&#34;&gt;Timeline&lt;a class=&#34;g-anchor&#34; href=&#34;#timeline&#34; aria-hidden=&#34;true&#34; tabindex=&#34;-1&#34;&gt;&lt;/a&gt;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;The approximative timelime will be:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Late December, 2026:&lt;/strong&gt; launch of the website of the 2027 edition (📣 dates, location)&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Late January, 2027:&lt;/strong&gt; opening of the Call For Papers&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;March 31, 2027:&lt;/strong&gt; closing of the Call For Papers&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Late April, 2027:&lt;/strong&gt; notification to the speakers&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Early May, 2027:&lt;/strong&gt; publication of the program &amp;amp; booking site&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;June 29 to July 1, 2026:&lt;/strong&gt; the conference&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>2027 edition annoucement 🎉</title>
+				<link>https://2027.pass-the-salt.org/blog/2027-edition-announcement/</link>
+				<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://2027.pass-the-salt.org/blog/2027-edition-announcement/</guid>
+				<description>&lt;h2 id=&#34;announcement&#34;&gt;Announcement&lt;a class=&#34;g-anchor&#34; href=&#34;#announcement&#34; aria-hidden=&#34;true&#34; tabindex=&#34;-1&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;This is the first post of the season to officially announce the launch of &lt;strong&gt;our 10th edition&lt;/strong&gt; 🎉&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Main information:&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;📆 &lt;strong&gt;dates:&lt;/strong&gt; From Tuesday &lt;strong&gt;June 29&lt;/strong&gt; at 2PM to Thursday &lt;strong&gt;July 1, 2027&lt;/strong&gt;.&lt;/li&gt;&#xA;&lt;li&gt;🌐 &lt;strong&gt;location:&lt;/strong&gt; like the 2 previous editions, the 2027 conference will take place at the &lt;strong&gt;Lille Catholic University&lt;/strong&gt;, in the center of Lille, France (&lt;a href=&#34;https://maps.app.goo.gl/J2uYiRaoKP7VmMSk8&#34;&gt;Google Maps&lt;/a&gt; | &lt;a href=&#34;https://osm.org/go/0EgIjC2uR&#34;&gt;Openstreetmap&lt;/a&gt;).&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;timeline&#34;&gt;Timeline&lt;a class=&#34;g-anchor&#34; href=&#34;#timeline&#34; aria-hidden=&#34;true&#34; tabindex=&#34;-1&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;The approximative timelime will be:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Late December, 2026:&lt;/strong&gt; launch of the website of the 2027 edition (📣 dates, location)&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Late January, 2027:&lt;/strong&gt; opening of the Call For Papers&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;March 31, 2027:&lt;/strong&gt; closing of the Call For Papers&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Late April, 2027:&lt;/strong&gt; notification to the speakers&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Early May, 2027:&lt;/strong&gt; publication of the program &amp;amp; booking site&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;June 29 to July 1, 2026:&lt;/strong&gt; the conference&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>About Pass the SALT</title>
+				<link>https://2027.pass-the-salt.org/about/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://2027.pass-the-salt.org/about/</guid>
+				<description>&lt;h2 id=&#34;previously&#34;&gt;Previously&lt;a class=&#34;g-anchor&#34; href=&#34;#previously&#34; aria-hidden=&#34;true&#34; tabindex=&#34;-1&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;In 2008, @cbrocas started the curation of the Security track of RMLL, a conference dedicated to Free Software.&lt;/p&gt;&#xA;&lt;p&gt;Then, @moutane, @doegox, @cryptocorn and @cfoll joined respectively in 2010, 2013, 2014 and 2017.&lt;/p&gt;&#xA;&lt;p&gt;The team finally found Pass the SALT in 2018 in Lille, France.&lt;/p&gt;&#xA;&lt;h2 id=&#34;main-goals&#34;&gt;Main goals&lt;a class=&#34;g-anchor&#34; href=&#34;#main-goals&#34; aria-hidden=&#34;true&#34; tabindex=&#34;-1&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;We launched it to &lt;strong&gt;create a space for FLOSS developers &amp;amp; security researchers&lt;/strong&gt; to :&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;share&lt;/strong&gt; their research or software with the people coming from the 2 communities&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;exchange&lt;/strong&gt; during relaxed social moments full of open minded and talented people, attendees and speakers,&lt;/li&gt;&#xA;&lt;li&gt;and &lt;strong&gt;setting up bridges between people from different Security communities&lt;/strong&gt;.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;👉️ More information on our www site: &lt;a href=&#34;https://www.pass-the-salt.org/about/&#34;&gt;https://www.pass-the-salt.org/about/&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Alex Example</title>
+				<link>https://2027.pass-the-salt.org/speakers/alex/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://2027.pass-the-salt.org/speakers/alex/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Code of Conduct</title>
+				<link>https://2027.pass-the-salt.org/code-of-conduct/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://2027.pass-the-salt.org/code-of-conduct/</guid>
+				<description>&lt;p&gt;Pass the SALT is an event where we want everyone to feel safe and comfortable. We encourage all participants to make each other feel welcome and included in activities throughout the conference. Accordingly, all attendees are expected to show respect and courtesy to each other throughout the conference and at all conference events. We ask everyone to agree to and follow these rules :&#xA;&lt;br&gt;&lt;br&gt;&#xA;&lt;b&gt;Be excellent and inclusive to everyone:&lt;/b&gt;   Pass the Salt is dedicated to providing a harassment-free conference experience for everyone, regardless of gender, gender identity and expression, sexual orientation, disability, physical appearance, body size, race, age, or religion. We do not tolerate harassment of conference participants in any form. Participants asked to stop any harassing behavior are expected to comply immediately.&#xA;&lt;br&gt;&lt;br&gt;&#xA;&lt;b&gt;Consider what you share: &lt;/b&gt; all communication should be appropriate for an audience including people of many different backgrounds. Sexual language and imagery is not appropriate for any conference venue, including talks.&#xA;&lt;br&gt;&lt;br&gt;&#xA;&lt;strong&gt;In case of problem :&lt;/strong&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Get involved</title>
+				<link>https://2027.pass-the-salt.org/get-involved/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://2027.pass-the-salt.org/get-involved/</guid>
+				<description>&lt;h2 id=&#34;host-a-session&#34;&gt;Host a session&lt;a class=&#34;g-anchor&#34; href=&#34;#host-a-session&#34; aria-hidden=&#34;true&#34; tabindex=&#34;-1&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;We&amp;rsquo;re always looking for members to lead a session! No experience necessary. Whether it&amp;rsquo;s your first time or your fiftieth, we welcome you, and we&amp;rsquo;ll help you prepare, rehearse, or even co-host.&lt;/p&gt;&#xA;&lt;p&gt;Sessions run 20–30 minutes; show &amp;amp; tell spots are just five. Bring anything our community would love.&lt;/p&gt;&#xA;&lt;a class=&#34;g-btn g-btn--primary&#34; href=&#34;mailto:hello@example.com?subject=Session%20idea&#34;&gt;&lt;i class=&#34;fa-solid fa-hand-sparkles&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt;Suggest a session&#xD;&#xA;&lt;/a&gt;&#xD;&#xA;&#xA;&lt;h2 id=&#34;offer-a-venue&#34;&gt;Offer a venue&lt;a class=&#34;g-anchor&#34; href=&#34;#offer-a-venue&#34; aria-hidden=&#34;true&#34; tabindex=&#34;-1&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Have a room for 20–40 people, near transit, with step-free access? You can host our next gathering. Community halls, cafés and workplaces make wonderful hosts. See the &lt;a href=&#34;https://2027.pass-the-salt.org/handbook/&#34;&gt;venue checklist&lt;/a&gt; for what we look for.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Lille Catholic University</title>
+				<link>https://2027.pass-the-salt.org/venues/catholic-university/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://2027.pass-the-salt.org/venues/catholic-university/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;#conference-location&#34;&gt;Location &amp;amp; accessibility&lt;/a&gt; | &lt;a href=&#34;#coming-to-the-conference-location-from-lille-stations-area&#34;&gt;How to come&lt;/a&gt; | &lt;a href=&#34;#registration&#34;&gt; Registration&lt;/a&gt; | &lt;a href=&#34;#social-event&#34;&gt; Social event&lt;/a&gt; | &lt;a href=&#34;#pauses&#34;&gt; Pauses &lt;/a&gt; | &lt;a href=&#34;#mid-day-lunchs&#34;&gt; Lunchs&lt;/a&gt;&#xA;&lt;br&gt;&lt;br&gt;&lt;/p&gt;&#xA;&lt;p&gt;The 2026 edition of Pass the SALT conference will be hosted for another year on the &lt;strong&gt;Université Catholique de Lille&lt;/strong&gt; campus in Lille center.&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;https://2027.pass-the-salt.org/images/jardins.jpg&#34; alt=&#34;2026 Pass the SALT will be hosted by Université catholique de Lille&#34; /&gt; &lt;br&gt;&lt;/p&gt;&#xA;&lt;h3 id=&#34;conference-location&#34;&gt;Conference location&lt;a class=&#34;g-anchor&#34; href=&#34;#conference-location&#34; aria-hidden=&#34;true&#34; tabindex=&#34;-1&#34;&gt;&lt;/a&gt;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;&lt;img src=&#34;https://2027.pass-the-salt.org/images/university-entrance.jpg&#34; alt=&#34;Entrance of the Université catholique de Lille&#34; width=&#34;90%&#34;/&gt; &lt;br&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Address:&lt;/strong&gt; &lt;a href=&#34;https://www.univ-catholille.fr/en/&#34;&gt;Université Catholique de Lille &lt;/a&gt;:&#xA;83 Bd Vauban, 59800 Lille&lt;br /&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Inside school location:&lt;/strong&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;em&gt;campus:&lt;/em&gt; Saint Raphaël&lt;/li&gt;&#xA;&lt;li&gt;&lt;em&gt;building:&lt;/em&gt; Louise WEISS&lt;/li&gt;&#xA;&lt;li&gt;&lt;em&gt;rooms:&lt;/em&gt; amphi 122 + rooms LW109 &amp;amp; LW112)&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Maps:&lt;/strong&gt; &lt;a href=&#34;https://maps.app.goo.gl/J2uYiRaoKP7VmMSk8&#34; &gt;Google Maps&lt;/a&gt; | &lt;a href=&#34;https://osm.org/go/0EgIjC2uR&#34; &gt;Openstreetmap&lt;/a&gt; &lt;br&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Persons with reduced mobility:&lt;/strong&gt; the event is accessible but the entrance requires the presence of a staff member. The number to request assistance will be displayed at the entrance. The access to the workshops rooms from the main lecture hall will be done through a lift usable with a staff member.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;coming-to-the-conference-location-from-lille-stations-area&#34;&gt;Coming to the conference location from Lille stations area&lt;a class=&#34;g-anchor&#34; href=&#34;#coming-to-the-conference-location-from-lille-stations-area&#34; aria-hidden=&#34;true&#34; tabindex=&#34;-1&#34;&gt;&lt;/a&gt;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;&lt;img src=&#34;https://2027.pass-the-salt.org/images/bus-5-gare-lille-flandres.jpg&#34; alt=&#34;Bus stop Line 5 near Gare Lille Flandres&#34; width=&#34;90%&#34;/&gt; &lt;br&gt;&#xA;&lt;em&gt;How to reach the L5 bus stop at Gare Lille Flandres&lt;/em&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Organization team</title>
+				<link>https://2027.pass-the-salt.org/authors/organizationteam/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://2027.pass-the-salt.org/authors/organizationteam/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Speak with us</title>
+				<link>https://2027.pass-the-salt.org/speak/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://2027.pass-the-salt.org/speak/</guid>
+				<description>&lt;p&gt;You do not need to be a professional speaker, and your topic does not need to be groundbreaking. Some of our best sessions have come from people talking about something they learned last month.&lt;/p&gt;&#xA;&lt;h2 id=&#34;what-we-look-for&#34;&gt;What we look for&lt;a class=&#34;g-anchor&#34; href=&#34;#what-we-look-for&#34; aria-hidden=&#34;true&#34; tabindex=&#34;-1&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;A talk that teaches, sparks a conversation, or shows the room something you are excited about. First-time speakers are especially welcome, this is a friendly place to start.&lt;/p&gt;&#xA;&lt;h2 id=&#34;lightning-talks-welcome&#34;&gt;Lightning talks welcome&lt;a class=&#34;g-anchor&#34; href=&#34;#lightning-talks-welcome&#34; aria-hidden=&#34;true&#34; tabindex=&#34;-1&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Not ready for a full session? A five-minute lightning talk is a great way to dip a toe in. Bring one idea, one demo, or one story.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Start here</title>
+				<link>https://2027.pass-the-salt.org/start/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://2027.pass-the-salt.org/start/</guid>
+				<description>&lt;p&gt;New faces are the whole point. You do not need to know anyone, and you do not need to be an expert, come as you are.&lt;/p&gt;&#xA;&lt;h2 id=&#34;what-a-typical-evening-looks-like&#34;&gt;What a typical evening looks like&lt;a class=&#34;g-anchor&#34; href=&#34;#what-a-typical-evening-looks-like&#34; aria-hidden=&#34;true&#34; tabindex=&#34;-1&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Doors open a little before the start time so there is room to arrive, grab a drink, and settle in. We usually open with quick welcomes, run the main session, then leave plenty of time to talk afterwards. Nothing is mandatory: stay for all of it or slip out when you need to.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

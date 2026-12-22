@@ -1,0 +1,1 @@
+{{ with (site.Params.faviconsvg | default site.Params.logo) }}<link rel="icon" href="{{ partial "rel-src.html" . }}" type="image/svg+xml">{{ end }}

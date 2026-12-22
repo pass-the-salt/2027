@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//2027 Pass the SALT | Free Software & Security conference\, 10th e
+ dition 🎉//Popular theme//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 Pass the SALT | Free Software & Security conference\, 10t
+ h edition 🎉 events
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:https://2027.pass-the-salt.org/events/2027-edition/
+DTSTAMP:20261222T162350Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270702
+SUMMARY:2027 Pass the SALT edition
+LOCATION:Lille Catholic University\, 83 Boulevard Vauban\, 59800 Lille\, Fr
+ ance
+DESCRIPTION:Our 10th edition is there. Let's make it as memorable as we can
+  ❤️\nhttps://2027.pass-the-salt.org/events/2027-edition/
+URL:https://2027.pass-the-salt.org/events/2027-edition/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

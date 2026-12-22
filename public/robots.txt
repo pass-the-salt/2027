@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://2027.pass-the-salt.org/sitemap.xml

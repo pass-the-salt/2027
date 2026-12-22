@@ -1,0 +1,261 @@
+name: Images must have alt text
+
+# Builds every site in the repo (docs site, exampleSite, four demos) and fails
+# if any <img> in the output lacks a non-empty alt attribute, or any markdown
+# image in content sources has empty alt text. See scripts/check-image-alt.py.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        # latest plus the documented minimum supported version.
+        # Changing the floor here means changing theme.toml, the README,
+        # and HUGO_VERSION in the Netlify UI (preview builds; not in this
+        # repo, see AGENTS.md).
+        hugo-version: ["latest", "0.146.0"]
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Hugo
+        uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: ${{ matrix.hugo-version }}
+
+      - name: Build all sites
+        run: |
+          THEME="$(basename "$GITHUB_WORKSPACE")"
+          build () {  # build <source-dir> <dest-subdir>
+            hugo --source "$1" \
+                 --themesDir "$(realpath --relative-to="$1" "$GITHUB_WORKSPACE/..")" \
+                 --theme "$THEME" \
+                 --destination "$GITHUB_WORKSPACE/alt-check-out/$2"
+          }
+          build site site
+          build exampleSite example
+          build demos/rocky-cove-aquarium aquarium
+          build demos/lucky-town-foodie foodie
+          build demos/kdrama-fan-club kdrama
+          build demos/truly-madly-riley superfan
+
+      - name: No double-escaped ampersands
+        run: |
+          # &amp;amp; means a URL was HTML-escaped twice (breaks query-string
+          # links); regression guard for the rel-href/safeHTML fix.
+          # HTML only: RSS XML legitimately double-escapes HTML in descriptions.
+          # Exclude the changelog page, which quotes a past double-escape bug.
+          if grep -rl --include='*.html' --exclude-dir=changelog '&amp;amp;' alt-check-out; then
+            echo "::error::double-escaped ampersand in built output"; exit 1
+          fi
+      - name: Check image alt text
+        run: |
+          python3 scripts/check-image-alt.py \
+            alt-check-out \
+            site/content exampleSite/content \
+            demos/rocky-cove-aquarium/content \
+            demos/lucky-town-foodie/content \
+            demos/kdrama-fan-club/content
+      - name: Validate JSON-LD
+        run: python3 scripts/check-jsonld.py alt-check-out
+      - name: Markdown tables get the scroll wrapper
+        # render-table.html wraps every table so a wide one scrolls on a phone;
+        # the starter handbook carries one so this cannot regress unnoticed.
+        run: grep -q '<div class="g-table-scroll"><table>' alt-check-out/example/handbook/index.html
+      - name: Validate iCalendar feeds
+        run: python3 scripts/check-ics.py alt-check-out
+
+      - name: Preview banner (params.previewMode)
+        run: |
+          # A generator sets params.previewMode on its throwaway build; the
+          # config it writes into the adopter's repo never does. Assert both.
+          THEME="$(basename "$GITHUB_WORKSPACE")"
+          printf '[params.previewMode]\n  note = "Expires in 60 minutes."\n' > exampleSite/preview-mode.toml
+          hugo --source exampleSite \
+               --themesDir "$(realpath --relative-to=exampleSite "$GITHUB_WORKSPACE/..")" \
+               --theme "$THEME" \
+               --config hugo.toml,preview-mode.toml \
+               --destination "$GITHUB_WORKSPACE/preview-out"
+          rm exampleSite/preview-mode.toml
+          grep -q 'class="g-previewbar"' preview-out/index.html
+          grep -q 'Expires in 60 minutes.' preview-out/index.html
+          if grep -rl --include='*.html' 'g-previewbar' alt-check-out; then
+            echo "::error::the preview bar reached a build that did not ask for it"; exit 1
+          fi
+
+      - name: Subpath deployment (baseURL with a path)
+        run: |
+          # A Pages project site lives at user.github.io/repo/. Every internal
+          # href and src must carry that path: relURL/relLangURL silently drop
+          # it when the value starts with a slash, which is how front matter
+          # written the Astro way ("/images/x.png") 404s here. rel-href.html
+          # and rel-src.html exist to prevent exactly that.
+          # (The deploy workflow has the same guard, but it no-ops on the
+          # theme's own custom-domain deployment, so run it here too.)
+          THEME="$(basename "$GITHUB_WORKSPACE")"
+          sub () {  # sub <source-dir> <dest-subdir>
+            hugo --source "$1" \
+                 --themesDir "$(realpath --relative-to="$1" "$GITHUB_WORKSPACE/..")" \
+                 --theme "$THEME" \
+                 --baseURL "https://example.com/sub/" \
+                 --destination "$GITHUB_WORKSPACE/subpath-out/$2"
+          }
+          sub exampleSite example
+          sub demos/kdrama-fan-club kdrama
+          leaks=$(grep -rhoE '(href|src)="/[^"]*"' subpath-out --include='*.html' \
+                  | grep -vE '^(href|src)="/sub' | sort -u | head -20 || true)
+          if [ -n "$leaks" ]; then
+            echo "::error::internal link or asset missing the /sub base path:"; echo "$leaks"; exit 1
+          fi
+          # absolute URLs (canonical, og:image, JSON-LD, feeds) keep the subpath too
+          grep -q '"url":"https://example.com/sub/"' subpath-out/example/index.html
+          grep -q 'og:image" content="https://example.com/sub/' subpath-out/example/index.html
+          grep -q 'https://example.com/sub/events/' subpath-out/example/llms.txt
+          # markdown body links written "/handbook/" pick up the prefix
+          grep -q 'href="/sub/handbook/"' subpath-out/example/runbooks/index.html
+          python3 scripts/check-jsonld.py subpath-out
+          python3 scripts/check-ics.py subpath-out
+
+      - name: Empty state + notice banner (§5)
+        run: |
+          # A fixture site with no upcoming events must render the designed
+          # empty state (home + events list) and the site-wide notice banner.
+          THEME="$(basename "$GITHUB_WORKSPACE")"
+          SRC=scripts/fixtures/empty-events
+          hugo --source "$SRC" \
+               --themesDir "$(realpath --relative-to="$SRC" "$GITHUB_WORKSPACE/..")" \
+               --theme "$THEME" \
+               --destination "$GITHUB_WORKSPACE/empty-state-out"
+          out="$GITHUB_WORKSPACE/empty-state-out"
+          # Notice banner: rendered, inline markdown applied, optional link present
+          grep -q 'class="g-notice" role="status"' "$out/index.html"
+          grep -q '<strong>Stay tuned</strong>' "$out/index.html"
+          grep -q '>Learn more</a>' "$out/index.html"
+          # Empty state on home and events list: message + calendar link + chat CTA
+          for page in index.html events/index.html; do
+            grep -q 'g-empty' "$out/$page"
+            grep -q 'follow us to hear when the next one lands' "$out/$page"
+            grep -q 'events/calendar.ics' "$out/$page"
+            grep -q 'Join our chat' "$out/$page"
+          done
+
+      - name: Join links
+        run: |
+          # joinUrl is published on the page, in the feed and in the JSON-LD,
+          # and withheld from all three while planning or cancelled (PARITY.md,
+          # "Join links").
+          THEME="$(basename "$GITHUB_WORKSPACE")"
+          SRC=scripts/fixtures/join-links
+          hugo --source "$SRC" \
+               --themesDir "$(realpath --relative-to="$SRC" "$GITHUB_WORKSPACE/..")" \
+               --theme "$THEME" \
+               --destination "$GITHUB_WORKSPACE/join-links-out"
+          out="$GITHUB_WORKSPACE/join-links-out"
+          python3 scripts/check-ics.py "$out"
+          python3 scripts/check-jsonld.py "$out"
+          # Page: outline button beside the RSVP, primary without one.
+          grep -qF 'g-btn--outline g-btn--lg" href="https://example.com/meet/online?pwd=a,b;c"' "$out/events/online/index.html"
+          # A link to the site itself opens in the same tab; a full one in a new tab.
+          grep -qF 'g-btn--primary g-btn--lg" href="/watch/live/"><i' "$out/events/relative/index.html"
+          grep -qF 'href="zoommtg://zoom.us/join?confno=123"><i' "$out/events/app-link/index.html"
+          grep -qF '"url":"https://example.com/meet/upper"' "$out/events/uppercase/index.html"
+          grep -qF '"url":"https://example.com/meet/protocol-relative"' "$out/events/protocol-relative/index.html"
+          grep -qF '"url":"https://example.com/meet/online?pwd=a,b;c"' "$out/events/online/index.html"
+          grep -qF '"url":"https://example.com/watch/live/"' "$out/events/relative/index.html"
+          grep -qF '"url":"https://example.com/events/app-link/"' "$out/events/app-link/index.html"
+          # Feed, unfolded: escaped in TEXT values, raw in CONFERENCE, absolute.
+          tr -d '\r' < "$out/events/calendar.ics" | sed -e ':a' -e 'N' -e '$!ba' -e 's/\n //g' > "$RUNNER_TEMP/join.ics"
+          grep -qxF 'LOCATION:https://example.com/meet/online?pwd=a\,b\;c' "$RUNNER_TEMP/join.ics"
+          grep -qF 'Join online: https://example.com/meet/online?pwd=a\,b\;c' "$RUNNER_TEMP/join.ics"
+          grep -qxF 'CONFERENCE;VALUE=URI:https://example.com/meet/online?pwd=a,b;c' "$RUNNER_TEMP/join.ics"
+          grep -qxF 'CONFERENCE;VALUE=URI:https://example.com/watch/live/' "$RUNNER_TEMP/join.ics"
+          grep -qxF 'CONFERENCE;VALUE=URI:zoommtg://zoom.us/join?confno=123' "$RUNNER_TEMP/join.ics"
+          grep -qxF 'CONFERENCE;VALUE=URI:https://example.com/meet/protocol-relative' "$RUNNER_TEMP/join.ics"
+          grep -qxF 'LOCATION:Flat Hall\, 1 Example Street' "$RUNNER_TEMP/join.ics"
+          grep -qxF 'LOCATION:9 Hybrid Road' "$RUNNER_TEMP/join.ics"
+          if grep -rqE 'withheld-(while-planning|when-cancelled)' "$out"; then
+            echo "::error::a planning or cancelled event published its joinUrl or RSVP link"; exit 1
+          fi
+
+      - name: Bad join links stop the build
+        run: |
+          # Each bad joinUrl, even on a planning event, must fail the build
+          # with its message. The unsafe-scheme check is what makes the
+          # button's safeURL safe, so it must never silently pass.
+          THEME="$(basename "$GITHUB_WORKSPACE")"
+          check_bad () {  # check_bad <joinUrl TOML value> <expected message>
+            site="$RUNNER_TEMP/bad-join-site"
+            rm -rf "$site" && cp -R scripts/fixtures/join-links "$site"
+            printf '+++\ntitle = "Bad"\ndate = 2099-10-06\nplanning = true\njoinUrl = %s\n+++\n' "$1" > "$site/content/events/bad.md"
+            if hugo --source "$site" --themesDir "$GITHUB_WORKSPACE/.." --theme "$THEME" \
+                 --destination "$RUNNER_TEMP/bad-join-out" > "$RUNNER_TEMP/bad-join.log" 2>&1; then
+              echo "::error::joinUrl $1 built, but must stop the build"; exit 1
+            fi
+            grep -qF "$2" "$RUNNER_TEMP/bad-join.log" || { cat "$RUNNER_TEMP/bad-join.log"; exit 1; }
+          }
+          check_bad '"JaVaScript:alert(1)"' 'uses a scheme that is not allowed'
+          check_bad '"data:text/html,x"' 'uses a scheme that is not allowed'
+          check_bad '"meet.google.com/abc-defg"' 'is not a full link'
+          check_bad '"meet.example.com:8443/room"' 'is not a full link'
+          check_bad '"https://zoom.us/j/123 (passcode 456)"' 'has a space'
+          # A non-breaking space, as pasted from a rich-text invite.
+          check_bad "\"https://zoom.us/j/123$(printf '\302\240')(passcode)\"" 'has a space'
+          # A zero-width space, which neither side's \s matches.
+          check_bad "\"https://zoom.us/j/123$(printf '\342\200\213')\"" 'invisible character'
+          # A left-to-right mark, which can ride along from a rich-text invite.
+          check_bad "\"https://zoom.us/j/123$(printf '\342\200\216')\"" 'invisible character'
+          # A backslash: browsers read /\host as //host, another site.
+          check_bad '"/\\meet.example/x"' 'has a backslash'
+          check_bad '"https://example.com/a\nb"' 'has a line break'
+
+      - name: Multi-day events
+        run: |
+          # A fixture event that started in the past and ends far in the
+          # future: it must count as upcoming, show its span, land in the feed
+          # as an all-day span, and list its talks undated first, then by day.
+          THEME="$(basename "$GITHUB_WORKSPACE")"
+          SRC=scripts/fixtures/multi-day-events
+          hugo --source "$SRC" \
+               --themesDir "$(realpath --relative-to="$SRC" "$GITHUB_WORKSPACE/..")" \
+               --theme "$THEME" \
+               --destination "$GITHUB_WORKSPACE/multi-day-out"
+          out="$GITHUB_WORKSPACE/multi-day-out"
+          grep -q 'Next event: Multi-day fixture' "$out/llms.txt"
+          if grep -q 'g-empty' "$out/events/index.html"; then
+            echo "::error::the in-progress multi-day event is not listed as upcoming"; exit 1
+          fi
+          grep -q '"endDate":"2099-12-31"' "$out/events/in-progress/index.html"
+          grep -q 'DTSTART;VALUE=DATE:20200101' "$out/events/calendar.ics"
+          grep -q 'DTEND;VALUE=DATE:21000101' "$out/events/calendar.ics"
+          python3 scripts/check-ics.py "$out"
+          python3 scripts/check-jsonld.py "$out"
+          python3 - "$out/events/in-progress/index.html" <<'PY'
+          import sys
+          html = open(sys.argv[1], encoding="utf-8").read()
+          order = [html.index(t) for t in ("Undated session", "First-day session", "Second-day session")]
+          assert order == sorted(order), f"talks out of order: {order}"
+          assert html.count('class="g-schedule-day"') == 2, "expected one heading per scheduled day"
+          PY
+          # The /talks/ index lists them in the same order, and leaves a
+          # one-day event's talks as written.
+          python3 - "$out/talks/index.html" <<'PY'
+          import sys
+          html = open(sys.argv[1], encoding="utf-8").read()
+          order = [html.index(t) for t in ("Undated session", "First-day session", "Second-day session")]
+          assert order == sorted(order), f"talks index out of order: {order}"
+          assert html.index("Written first") < html.index("Written second"), "one-day talks reordered"
+          PY
+          # The event row's span carries word joiners and no-break spaces, so
+          # the narrow date box cannot leave the end day alone on a line.
+          python3 - "$out/events/index.html" <<'PY'
+          import sys
+          html = open(sys.argv[1], encoding="utf-8").read()
+          for span in ("Jan 16\u2060\u00a0–\u2060\u00a017", "Apr\u2060\u00a030\u2060\u00a0– May\u2060\u00a02",
+                       "Jan\u2060\u00a01\u2060\u00a0– Dec\u2060\u00a031"):
+              assert span in html, f"event row span missing or breakable: {span!r}"
+          PY

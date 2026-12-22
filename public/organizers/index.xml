@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Organizers on 2027 Pass the SALT | Free Software &amp; Security conference, 10th edition 🎉</title>
+		<link>https://2027.pass-the-salt.org/organizers/</link>
+		<description>Recent content in Organizers on 2027 Pass the SALT | Free Software &amp; Security conference, 10th edition 🎉</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<atom:link href="https://2027.pass-the-salt.org/organizers/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Core team</title>
+				<link>https://2027.pass-the-salt.org/organizers/coreteam/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://2027.pass-the-salt.org/organizers/coreteam/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>D-Day team</title>
+				<link>https://2027.pass-the-salt.org/organizers/ddayteam/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://2027.pass-the-salt.org/organizers/ddayteam/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Video team</title>
+				<link>https://2027.pass-the-salt.org/organizers/videoteam/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://2027.pass-the-salt.org/organizers/videoteam/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Program Committe</title>
+				<link>https://2027.pass-the-salt.org/organizers/programcommittee/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://2027.pass-the-salt.org/organizers/programcommittee/</guid>
+				<description></description>
+			</item>
+	</channel>
+</rss>
