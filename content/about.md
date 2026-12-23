@@ -4,12 +4,11 @@ eyebrow = "About us"
 lead = "A conference dedicated to Free Software & Security. Some words about it. "
 +++
 
-## Previously
-In 2008, @cbrocas started the curation of the Security track of RMLL, a conference dedicated to Free Software.
-
-Then, @moutane, @doegox, @cryptocorn and @cfoll joined respectively in 2010, 2013, 2014 and 2017.
-
-The team finally found Pass the SALT in 2018 in Lille, France.
+## Short history
+- In 2008, [@cbrocas](https://infosec.exchange/deck/@cbrocas) started the curation of the Security track of RMLL, a conference dedicated to Free Software.
+- Then, [@moutane](https://moutane.net/), [@doegox](https://infosec.exchange/deck/@doegox), [@cryptocorn](https://infosec.exchange/@cryptocorn) and [@cfoll](https://www.linkedin.com/in/follc/) joined respectively in 2010, 2013, 2014 and 2017.
+- The core team finally found Pass the SALT in 2018 in Lille, France.
+- More new and old friends then joined the different teams (core, d-day, program committee).
 
 ## Main goals
 

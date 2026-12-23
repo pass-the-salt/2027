@@ -36,17 +36,41 @@ buildFuture = true
   weight = 20
 [[menu.main]]
   name = "News"
-  url = "/blog/"
+  url = "/news/"
   weight = 20
 [[menu.main]]
-  name = "The Event"
-  url = "/events/"
+  name = "Your Conference"
+  # url = "/events/"
   weight = 30
 [[menu.main]]
   name = "Practical"
   url = "/venues/catholic-university/"
-  parent = "The Event"
+  parent = "Your Conference"
   weight = 30
+[[menu.main]]
+  name = "Sponsors"
+  url = "/sponsors/"
+  weight = 35
+[[menu.main]]
+  name = "Ressources"
+  # url = "/events/"
+  weight = 40
+[[menu.main]]
+  name = "Archives"
+  url = "https://archives.pass-the-salt.org/Pass%20the%20SALT/"
+  parent = "Ressources"
+  weight = 40
+[[menu.main]]
+  name = "Video Portal"
+  url = "https://passthesalt.ubicast.tv/channels/"
+  parent = "Ressources"
+  weight = 40
+[[menu.main]]
+  name = "www site"
+  url = "https://www.pass-the-salt.org/"
+  parent = "Ressources"
+  weight = 40
+
 # [[menu.main]]
 #   name = "Handbook"
 #   url = "/handbook/"
@@ -97,6 +121,10 @@ buildFuture = true
     label = "Mastodon"
     icon  = "fa-brands fa-mastodon"
     url   = "https://infosec.exchange/@passthesaltcon"
+  [[params.social]]
+    label = "X"
+    icon  = "fa-brands fa-x-twitter"
+    url   = "https://x.com/passthesaltcon"
   [[params.social]]
     label = "Linkedin"
     icon  = "fa-brands fa-linkedin"

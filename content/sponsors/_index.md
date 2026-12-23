@@ -5,5 +5,5 @@ title = "Our sponsors"
 # theme site ("Sponsors & other directories").
 type = "organizers"
 eyebrow = "Sponsors"
-lead = "The organizations that keep our events free. Discover them! 🙏"
+lead = "They support us to bring on our free event stage such high quality speakers and research. Discover them! 💚 <br><br> Want to sponsor the conference? Please find here our [sponsoring brochure](/files/sponsoring-brochure-EN-2027.pdf) 🙏"
 +++
