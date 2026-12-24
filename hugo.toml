@@ -80,7 +80,7 @@ buildFuture = true
   tagline = "Pass the SALT - Security And Libre Talks"
   description = "When Free Software encounters Security!"
   brandName = "Pass"
-  brandSub = "the SALT | The Free Software & Security Conference"
+  brandSub = "the SALT | The Free Software & Security Conference."
 
   logo = "images/favicon.png"
   faviconsvg = "images/logo-salt-black.svg"
