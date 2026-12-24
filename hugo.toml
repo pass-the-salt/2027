@@ -77,8 +77,8 @@ buildFuture = true
 #   weight = 50
 
 [params]
-  tagline = "A starter site for the Popular theme"
-  description = "Describe your community here."
+  tagline = "Pass the SALT - Security And Libre Talks"
+  description = "When Free Software encounters Security!"
   brandName = "Pass"
   brandSub = "the SALT | The Free Software & Security Conference"
 

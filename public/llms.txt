@@ -1,6 +1,6 @@
 # 2027 Pass the SALT | Free Software & Security conference, 10th edition 🎉
 
-Describe your community here.
+When Free Software encounters Security!
 
 Next event: 2027 Pass the SALT edition on Tuesday, June 29, 2027 – Thursday, July 1, 2027 (https://2027.pass-the-salt.org/events/2027-edition/)
 
